@@ -1,0 +1,175 @@
+
+/* =========================
+   GIGMETRICS - MAIN STYLES
+========================= */
+
+:root {
+    --primary: #2563eb;
+    --dark: #172554;
+    --background: #f8fafc;
+    --white: #ffffff;
+    --text: #334155;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* Header */
+
+header {
+    background: var(--dark);
+    color: var(--white);
+    padding: 25px 8%;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #cbd5e1;
+    margin-bottom: 18px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 15px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+/* Main content */
+
+main {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 24px;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+section:first-child {
+    background: var(--white);
+    padding: 45px;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+}
+
+h2 {
+    color: var(--dark);
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: var(--dark);
+    margin-bottom: 8px;
+}
+
+section p {
+    margin-bottom: 18px;
+}
+
+/* Links and buttons */
+
+main a {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 11px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+main a:hover {
+    background: #1d4ed8;
+}
+
+/* Feature cards */
+
+article {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    min-width: 220px;
+    background: var(--white);
+    padding: 22px;
+    margin: 10px 1%;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+article p {
+    color: var(--muted);
+    margin-bottom: 0;
+}
+
+/* Footer */
+
+footer {
+    background: var(--dark);
+    color: var(--white);
+    text-align: center;
+    padding: 22px;
+    margin-top: 60px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+    header {
+        padding: 22px;
+    }
+
+    nav {
+        gap: 14px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 16px;
+    }
+
+    section:first-child {
+        padding: 25px;
+    }
+
+    article {
+        display: block;
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
