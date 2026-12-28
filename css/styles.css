@@ -1,16 +1,14 @@
 
-/* =========================
-   GIGMETRICS - MAIN STYLES
-========================= */
-
 :root {
     --primary: #2563eb;
+    --primary-dark: #1d4ed8;
     --dark: #172554;
-    --background: #f8fafc;
+    --background: #f1f5f9;
     --white: #ffffff;
     --text: #334155;
     --muted: #64748b;
     --border: #e2e8f0;
+    --success: #15803d;
 }
 
 * {
@@ -26,7 +24,7 @@ body {
     line-height: 1.7;
 }
 
-/* Header */
+/* HEADER */
 
 header {
     background: var(--dark);
@@ -35,22 +33,19 @@ header {
 }
 
 header h1 {
-    font-size: 30px;
+    font-size: 32px;
     letter-spacing: 1px;
 }
 
 header p {
     color: #cbd5e1;
-    margin-bottom: 18px;
 }
-
-/* Navigation */
 
 nav {
     display: flex;
     flex-wrap: wrap;
     gap: 24px;
-    margin-top: 15px;
+    margin-top: 18px;
 }
 
 nav a {
@@ -64,7 +59,7 @@ nav a:hover {
     color: #93c5fd;
 }
 
-/* Main content */
+/* MAIN */
 
 main {
     max-width: 1100px;
@@ -78,7 +73,7 @@ section {
 
 section:first-child {
     background: var(--white);
-    padding: 45px;
+    padding: 40px;
     border-radius: 14px;
     border: 1px solid var(--border);
 }
@@ -86,35 +81,24 @@ section:first-child {
 h2 {
     color: var(--dark);
     font-size: 28px;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 h3 {
     color: var(--dark);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
-section p {
-    margin-bottom: 18px;
+p {
+    margin-bottom: 16px;
 }
 
-/* Links and buttons */
-
-main a {
-    display: inline-block;
-    background: var(--primary);
-    color: var(--white);
-    padding: 11px 20px;
-    border-radius: 7px;
-    text-decoration: none;
-    font-weight: bold;
+ul {
+    padding-left: 24px;
+    margin-bottom: 20px;
 }
 
-main a:hover {
-    background: #1d4ed8;
-}
-
-/* Feature cards */
+/* CARDS */
 
 article {
     display: inline-block;
@@ -122,28 +106,143 @@ article {
     width: 31%;
     min-width: 220px;
     background: var(--white);
-    padding: 22px;
+    padding: 24px;
     margin: 10px 1%;
     border: 1px solid var(--border);
     border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
 }
 
 article p {
     color: var(--muted);
-    margin-bottom: 0;
 }
 
-/* Footer */
+/* LINKS AND BUTTONS */
+
+main a,
+button {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+main a:hover,
+button:hover {
+    background: var(--primary-dark);
+}
+
+/* FORMS */
+
+form {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: var(--dark);
+    margin: 18px 0 7px;
+}
+
+input,
+select {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    font-size: 15px;
+    background: var(--white);
+    color: var(--text);
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: var(--primary);
+}
+
+form button {
+    margin-top: 25px;
+}
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 15px;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    background: var(--dark);
+    color: var(--white);
+}
+
+tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+/* CALCULATOR RESULTS */
+
+#results {
+    background: var(--white);
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+}
+
+#results article {
+    width: 30%;
+    border-left: 4px solid var(--primary);
+}
+
+#results article p {
+    color: var(--success);
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* FOOTER */
 
 footer {
     background: var(--dark);
     color: var(--white);
     text-align: center;
-    padding: 22px;
+    padding: 25px;
     margin-top: 60px;
 }
 
-/* Mobile layout */
+footer p {
+    margin: 0;
+}
+
+/* MOBILE RESPONSIVENESS */
 
 @media (max-width: 650px) {
     header {
@@ -163,7 +262,8 @@ footer {
         padding: 25px;
     }
 
-    article {
+    article,
+    #results article {
         display: block;
         width: 100%;
         margin: 12px 0;
@@ -171,5 +271,18 @@ footer {
 
     h2 {
         font-size: 23px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th,
+    td {
+        padding: 9px;
     }
 }
