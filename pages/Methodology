@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Methodology | GigMetrics</title>
+
+    <meta name="description" content="Understand the calculations, assumptions and limitations used by GigMetrics.">
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GigMetrics</h1>
+        <p>Understand Your Work. Measure Your Earnings.</p>
+
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../about.html">About</a>
+            <a href="calculator.html">Calculator</a>
+            <a href="comparison.html">Comparison</a>
+            <a href="methodology.html">Methodology</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Methodology</h2>
+
+            <p>
+                GigMetrics uses a simple income and expense model
+                to estimate the weekly and monthly take-home income
+                of workers in different gig economy categories.
+            </p>
+        </section>
+
+        <section>
+            <h2>1. Data Inputs</h2>
+
+            <p>
+                The calculator uses information entered by the user,
+                including:
+            </p>
+
+            <ul>
+                <li>Working days per week</li>
+                <li>Working hours per day</li>
+                <li>Estimated gross earnings per day</li>
+                <li>Demand scenario</li>
+                <li>Platform fees and deductions</li>
+                <li>Travel, fuel or charging expenses</li>
+                <li>Phone and internet expenses</li>
+                <li>Maintenance, equipment and other expenses</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. Calculation Formulas</h2>
+
+            <h3>Weekly Gross Earnings</h3>
+            <p>
+                Weekly Gross = Working Days × Daily Gross Earnings × Demand Factor
+            </p>
+
+            <h3>Total Weekly Expenses</h3>
+            <p>
+                Weekly Expenses = Platform Fees + Travel Costs +
+                Phone Costs + Maintenance + Other Expenses
+            </p>
+
+            <h3>Estimated Weekly Net Income</h3>
+            <p>
+                Weekly Net Income = Weekly Gross Earnings − Weekly Expenses
+            </p>
+
+            <h3>Estimated Net Income Per Hour</h3>
+            <p>
+                Hourly Net Income = Weekly Net Income ÷ Total Weekly Working Hours
+            </p>
+
+            <h3>Approximate Monthly Net Income</h3>
+            <p>
+                Monthly Estimate = Weekly Net Income × 4.33
+            </p>
+        </section>
+
+        <section>
+            <h2>3. Demand Scenarios</h2>
+
+            <p>
+                GigMetrics includes three illustrative demand scenarios
+                to explore how changes in work opportunities may affect
+                estimated gross earnings.
+            </p>
+
+            <ul>
+                <li>Low Demand: 0.80 multiplier</li>
+                <li>Normal Demand: 1.00 multiplier</li>
+                <li>High Demand: 1.20 multiplier</li>
+            </ul>
+
+            <p>
+                These multipliers are model assumptions, not measured
+                industry-wide demand statistics.
+            </p>
+        </section>
+
+        <section>
+            <h2>4. Illustrative Example</h2>
+
+            <p>
+                Consider a hypothetical worker who works six days
+                per week and earns ₹900 per day before expenses.
+            </p>
+
+            <ul>
+                <li>Weekly gross earnings: ₹5,400</li>
+                <li>Platform deductions: ₹500</li>
+                <li>Travel expenses: ₹1,200</li>
+                <li>Phone and internet: ₹150</li>
+                <li>Maintenance: ₹300</li>
+                <li>Total expenses: ₹2,150</li>
+                <li>Estimated weekly net income: ₹3,250</li>
+            </ul>
+
+            <p>
+                This example is hypothetical and does not represent
+                actual or average earnings of gig workers.
+            </p>
+        </section>
+
+        <section>
+            <h2>5. Model Limitations</h2>
+
+            <p>
+                The calculator is an educational estimation tool.
+                It does not capture every aspect of gig work.
+            </p>
+
+            <ul>
+                <li>Actual earnings can vary by location and platform.</li>
+                <li>Demand may change throughout the week and year.</li>
+                <li>Taxes, insurance, loan interest and depreciation are not included.</li>
+                <li>Unpaid waiting time and irregular expenses may be excluded.</li>
+                <li>Monthly estimates assume a consistent weekly pattern.</li>
+                <li>Actual working conditions and social security benefits are not measured.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>6. Research Approach</h2>
+
+            <p>
+                The wider project examines three categories:
+                app-based delivery, ride-hailing and online freelancing.
+                It uses secondary research and an illustrative
+                income-expense model to explore differences in their
+                financial structures.
+            </p>
+
+            <p>
+                Model assumptions should be distinguished from
+                published research findings and real worker experiences.
+            </p>
+        </section>
+
+        <section>
+            <h2>Explore the Calculator</h2>
+
+            <p>
+                Try changing the income, expenses and demand assumptions
+                to see how estimated take-home income changes.
+            </p>
+
+            <a href="calculator.html">Open Earnings Calculator</a>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>GigMetrics | An Educational Project on the Gig Economy</p>
+    </footer>
+
+</body>
+</html>
